@@ -4,6 +4,9 @@ from string import punctuation
 from nltk.tokenize import word_tokenize
 from nltk.stem import PorterStemmer
 from nltk.corpus import stopwords
+import nltk
+for pkg in ['punkt', 'stopwords', 'wordnet', 'omw-1.4', 'punkt_tab']:
+    nltk.download(pkg)
 
 ps = PorterStemmer()
 
